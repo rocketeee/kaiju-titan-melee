@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Vite / Web build output
+dist/
+dist-ssr/
+*.local
+
+# Android / Gradle build outputs & caches
+android/.gradle/
+android/app/build/
+android/build/
+android/capacitor-cordova-android-plugins/build/
+android/local.properties
+android/.idea/
+android/*.iml
+*.jks
+*.keystore
+keystore.properties
+android/keystore.properties
+
+# Release APK binaries (distributed via GitHub Releases; keep SHA256SUMS.txt tracked)
+releases/*.apk
+
+# Blender temporary / backup files
+*.blend1
+*.blend2
+tools/blender/qa/tmp/
+tools/qa/qa_report.json
+__pycache__/
+*.py[cod]
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kaiju Titan Melee</string>
+    <string name="title_activity_main">Kaiju Titan Melee</string>
+    <string name="package_name">com.kaijutitan.melee</string>
+    <string name="custom_url_scheme">com.kaijutitan.melee</string>
+</resources>

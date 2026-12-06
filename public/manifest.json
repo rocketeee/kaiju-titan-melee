@@ -1,0 +1,10 @@
+{
+  "name": "KAIJU: TITAN MELEE",
+  "short_name": "Kaiju Melee",
+  "description": "Single-player 3D destructible-city giant monster arena fighting game.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#070b14",
+  "theme_color": "#070b14"
+}
